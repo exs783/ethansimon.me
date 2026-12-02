@@ -709,6 +709,7 @@ const FLY_TRAJ = {"teacher":[[0.1,-0.1],[0.11,-0.1],[0.11,-0.1],[0.12,-0.09],[0.
     sensorPanelFigure: () => sensorPanelFigure(),
     quadcopterFigure: () => modelFigure("/assets/quadcopter-5in-drone.glb", "Quadcopter 5-inch drone frame", "/assets/quadcopter-orthographic.png"),
     x8TiltMotorFigure: () => modelFigure("/assets/x8-tailsitter-tilt-motor-assem.glb", "X-8 tailsitter tilt motor assembly", "/assets/x8-tailsitter-orthographic.png"),
+    darpaDesignOneFigure: () => modelFigure("/assets/darpa-theoretical-design-one.glb", "DARPA Lift 2028 theoretical design one, wing assembly"),
     quadcopterOrthoFigure: () => imgFigure("/assets/quadcopter-orthographic.png", "Quadcopter top-down orthographic view"),
     x8TailsitterOrthoFigure: () => imgFigure("/assets/x8-tailsitter-orthographic.png", "X-8 tailsitter top-down orthographic view"),
     tailSitterFigure: () => tailSitterFigure(),
